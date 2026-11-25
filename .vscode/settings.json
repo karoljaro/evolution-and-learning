@@ -3,5 +3,9 @@
 
     "python.analysis.diagnosticSeverityOverrides": {
         "reportUnknownMemberType": "none"
-    }
+    },
+
+    "flake8.args": [
+        "--extend-ignore=E302,E305"
+    ]
 }
